@@ -1,5 +1,5 @@
 // ==============================================================================
-// Карго-Трекер без нервов: Парсинг китайских накладных (1688 / Taobao / WeChat) с фото через Document AI + Gemini 2.5 Flash
+// Карго-Трекер без нервов: Парсинг китайских накладных (1688 / Taobao / WeChat) с фото через Document AI + Gemini 3.5 Flash-Lite
 // Source: OZAT Engineering Hub (https://ozat.kz)
 // GitHub: https://github.com/OZAT-kz/blog-configs/blob/main/cargo_parser_cloudrun.tf
 // ==============================================================================
